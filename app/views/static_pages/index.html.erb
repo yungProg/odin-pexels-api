@@ -1,0 +1,17 @@
+<%= form_with url: root_path, method: :get do |f| %>
+    <%= f.label :collection_id%><br>
+    <%= f.text_field :collection_id%><br>
+    <%= f.submit "Search collection" %>
+<% end %>
+
+<% if @my_collections %>
+    <ul>
+        <% @my_collections.media.each do |medium|%>
+            <% if medium.photo? %>
+            <li><img src=<%= (medium.src["original"]) %>></li>
+            <%end%>
+        <% end %>
+    </ul>
+<% else %>
+    <p><%= @error %></p>
+<% end %>

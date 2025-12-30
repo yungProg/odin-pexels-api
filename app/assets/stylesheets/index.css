@@ -1,0 +1,11 @@
+img {
+    width: 100%;
+    margin-bottom: 12px;
+    aspect-ratio: 9/16;
+}
+
+ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}

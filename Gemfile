@@ -66,3 +66,5 @@ group :test do
 end
 
 gem "pexels", "~> 0.5.0"
+
+gem "figaro", "~> 1.3"

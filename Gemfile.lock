@@ -205,6 +205,8 @@ GEM
     parser (3.3.10.0)
       ast (~> 2.4.1)
       racc
+    pexels (0.5.0)
+      requests (~> 1.0.2)
     pp (0.6.3)
       prettyprint
     prettyprint (0.2.0)
@@ -268,6 +270,7 @@ GEM
     regexp_parser (2.11.3)
     reline (0.6.3)
       io-console (~> 0.5)
+    requests (1.0.2)
     rexml (3.4.4)
     rubocop (1.82.1)
       json (~> 2.3)
@@ -391,6 +394,7 @@ DEPENDENCIES
   importmap-rails
   jbuilder
   kamal
+  pexels (~> 0.5.0)
   propshaft
   puma (>= 5.0)
   rails (~> 8.1.1)
@@ -485,6 +489,7 @@ CHECKSUMS
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   parallel (1.27.0) sha256=4ac151e1806b755fb4e2dc2332cbf0e54f2e24ba821ff2d3dcf86bf6dc4ae130
   parser (3.3.10.0) sha256=ce3587fa5cc55a88c4ba5b2b37621b3329aadf5728f9eafa36bbd121462aabd6
+  pexels (0.5.0) sha256=72cd7e3047e4684b7ffe5c009bc60258f51d0d8736e180d4ebc6cd7e02462a73
   pp (0.6.3) sha256=2951d514450b93ccfeb1df7d021cae0da16e0a7f95ee1e2273719669d0ab9df6
   prettyprint (0.2.0) sha256=2bc9e15581a94742064a3cc8b0fb9d45aae3d03a1baa6ef80922627a0766f193
   prism (1.7.0) sha256=10062f734bf7985c8424c44fac382ac04a58124ea3d220ec3ba9fe4f2da65103
@@ -507,6 +512,7 @@ CHECKSUMS
   rdoc (7.0.3) sha256=dfe3d0981d19b7bba71d9dbaeb57c9f4e3a7a4103162148a559c4fc687ea81f9
   regexp_parser (2.11.3) sha256=ca13f381a173b7a93450e53459075c9b76a10433caadcb2f1180f2c741fc55a4
   reline (0.6.3) sha256=1198b04973565b36ec0f11542ab3f5cfeeec34823f4e54cebde90968092b1835
+  requests (1.0.2) sha256=ea065cd72ff8ada9e3b55be50ea1e5a835493ef859cf161f7ab547f523ebf7b5
   rexml (3.4.4) sha256=19e0a2c3425dfbf2d4fc1189747bdb2f849b6c5e74180401b15734bc97b5d142
   rubocop (1.82.1) sha256=09f1a6a654a960eda767aebea33e47603080f8e9c9a3f019bf9b94c9cab5e273
   rubocop-ast (1.49.0) sha256=49c3676d3123a0923d333e20c6c2dbaaae2d2287b475273fddee0c61da9f71fd
